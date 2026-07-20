@@ -1,0 +1,6 @@
+{
+  "name": "Viscon Engineering & Tech",
+  "description": "Premium corporate website for Viscon Engineering & Tech, providing complete engineering, construction, and procurement services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
